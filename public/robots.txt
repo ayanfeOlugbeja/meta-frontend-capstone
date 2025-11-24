@@ -3,4 +3,4 @@ User-agent: *
 Disallow:
 
 # Specify the location of your sitemap
-Sitemap: https://littlelemon.abrahamaiyedogbon.vercel.app/sitemap.xml
+Sitemap: https://meta-frontend-capstone-abrahamaiyedogbon.vercel.app/sitemap.xml
