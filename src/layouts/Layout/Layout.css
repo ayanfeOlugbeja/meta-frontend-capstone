@@ -1,0 +1,14 @@
+.main-content {
+  padding: 2rem 1rem;
+  overflow-x: hidden;
+  overflow-y: auto;
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: calc(100vh - 80px - 200px);
+}
+
+@media screen and (max-width: 768px) {
+  .main-content {
+    padding: 1.5rem 1rem;
+  }
+}
